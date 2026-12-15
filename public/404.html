@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Consistent</title>
+  </head>
+  <body>
+    <script>
+      (function (location) {
+        const base = "/My-consistent/";
+        const route = location.pathname.startsWith(base)
+          ? location.pathname.slice(base.length)
+          : location.pathname.slice(1);
+        const query = location.search ? "&" + location.search.slice(1) : "";
+        location.replace(base + "?/" + route + query + location.hash);
+      })(window.location);
+    </script>
+  </body>
+</html>
