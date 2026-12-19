@@ -1,16 +1,45 @@
-# React + Vite
+# My Consistent
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplikasi pencatat kebiasaan berbasis React untuk membantu pengguna membangun rutinitas secara konsisten.
 
-Currently, two official plugins are available:
+## Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- GitHub Pages: https://fawazdzaki09.github.io/My-consistent/
+- Repository: https://github.com/fawazdzaki09/My-consistent
 
-## React Compiler
+## Fitur
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Dashboard progres, streak, target harian, dan grafik bulanan
+- Tambah, edit, dan hapus kebiasaan
+- Validasi form dan konfirmasi melalui SweetAlert
+- Pencarian, filter kategori, dan filter status
+- Halaman detail serta riwayat penyelesaian
+- Penyimpanan lokal menggunakan `localStorage`
+- Tema terang dan gelap
+- Tampilan responsif untuk desktop dan ponsel
 
-## Expanding the ESLint configuration
+## Menjalankan Lokal
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev
+```
+
+## Build Produksi
+
+```bash
+npm run build
+npm run preview
+```
+
+Hasil build berada pada folder `dist`.
+
+## Teknologi
+
+- React
+- Vite
+- React Router
+- Chart.js
+- Tailwind CSS
+- SweetAlert2
+- DummyJSON Quotes API
